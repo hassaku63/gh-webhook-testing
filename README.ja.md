@@ -4,6 +4,10 @@
 
 2 つの Claude Code セッションで、簡易的な開発フローを回すデモです。開発セッションが issue と PR を作り、監視セッションが [`gh webhook forward`](https://docs.github.com/ja/enterprise-cloud@latest/webhooks/testing-and-troubleshooting-webhooks/using-the-github-cli-to-forward-webhooks-for-testing) でそのイベントを受け取って、issue のトリアージと PR のレビューを返します。
 
+次の動画は、デモを 1 回実行した様子です。待ち時間は省いています。この回はレビューの指摘が 0 件だったので、次の「流れ」にある再レビューは起きず、開発セッションがそのまま PR をマージしています。
+
+![左の開発セッションが issue #7 と PR #8 を作ってマージし、右の監視セッションが issue をトリアージして PR をレビューする様子](demo.gif)
+
 ## 流れ
 
 ```mermaid

@@ -4,6 +4,10 @@
 
 A demo of a small development loop run by two Claude Code sessions. The developer session opens issues and pull requests. The watcher session receives those events with [`gh webhook forward`](https://docs.github.com/en/webhooks/testing-and-troubleshooting-webhooks/using-the-github-cli-to-forward-webhooks-for-testing), then answers each issue with a triage comment and each pull request with a review.
 
+The recording below shows one run of the demo, with idle time cut. The review in this run had no findings, so the pull request was merged without a second review. The sessions were told to write in Japanese; only the captions above them are in English.
+
+![The developer session on the left opens issue #7 and pull request #8 and merges it. The watcher session on the right triages the issue and reviews the pull request.](demo.en.gif)
+
 ## Flow
 
 ```mermaid
