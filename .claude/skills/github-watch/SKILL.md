@@ -36,4 +36,5 @@ Events that arrive while a task is running wait until it ends, then run in the o
 
 - When the Monitor expires, start again from step 2 of "Start". Events during the few seconds of the restart are not delivered.
 - When an error line arrives and the Monitor exits, report the line to the user. `Hook already exists` means another `gh webhook forward` is running on the same repository.
+- When the Monitor exits with a non-zero status and no error line arrived, read the Monitor's output file, which holds the stderr that did not become a notification, and report its last lines to the user. `watch.sh` prints its requirement errors (missing `jq` or `cli/gh-webhook`) there.
 - When asked to stop, stop the Monitor with TaskStop.
